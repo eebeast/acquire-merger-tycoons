@@ -95,3 +95,17 @@ Run all tests using:
 ```bash
 deno test --coverage
 ```
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `bin/` | Project directory |
+| `hooks/` | Project directory |
+| `public/` | Static web assets |
+| `src/` | Application source code |
+| `test/` | Automated tests |
+| `deno.json` | Deno configuration and tasks |
+| `Dockerfile` | Container build instructions |
+| `main.ts` | Source code |
+| `TODO.md` | Documentation or learning notes |
